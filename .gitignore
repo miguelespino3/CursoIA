@@ -1,0 +1,11 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+ 
+# Secretos y configuración local
+.env
+.env.*
+.agents/mcp_config.json
+ 
+# Dependencias, por si en el futuro se añaden
+node_modules/
